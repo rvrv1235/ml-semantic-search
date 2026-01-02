@@ -1,0 +1,14 @@
+# Ignore all hidden folders
+.*/
+
+# Common Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+.idea/
+.DS_Store

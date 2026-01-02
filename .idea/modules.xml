@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/MLtest.iml" filepath="$PROJECT_DIR$/MLtest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SemanticSearch.iml" filepath="$PROJECT_DIR$/SemanticSearch.iml" />
     </modules>
   </component>
 </project>
